@@ -1,0 +1,40 @@
+name: mealsight_mobile
+description: "MealSight - Child Nutrition Monitoring App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.2.1
+  image_picker: ^1.1.2
+  provider: ^6.1.2
+  intl: ^0.19.0
+  shared_preferences: ^2.2.3
+  fl_chart: ^0.68.0
+  sqflite: ^2.3.3+1
+  path_provider: ^2.1.2
+  flutter_secure_storage: ^9.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/mealsight_AI.png"
+  adaptive_icon_background: "#1a237e"
+  adaptive_icon_foreground: "assets/icon/mealsight_AI.png"
+  min_sdk_android: 21
